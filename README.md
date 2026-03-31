@@ -1,0 +1,1 @@
+# Diamond-Storage-Pattern
